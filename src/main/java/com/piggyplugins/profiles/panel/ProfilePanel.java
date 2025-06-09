@@ -97,7 +97,7 @@ public class ProfilePanel extends JPanel {
 
     private void setLoginIndex(int index) {
         try {
-            if (this.authHooks.getSetLoginIndexGarbageValue() <= Byte.MAX_VALUE) {
+            if (this.authHooks.getSetLoginIndexGarbageValue() <= Byte.MAX_VALUE && this.authHooks.getSetLoginIndexGarbageValue() >= Byte.MIN_VALUE) {
                 Class<?> paramComposition = Class.forName(this.authHooks.getSetLoginIndexClassName(), true,
                         client.getClass().getClassLoader());
                 Method updateLoginIndex = paramComposition.getDeclaredMethod(this.authHooks.getSetLoginIndexMethodName(),
@@ -105,7 +105,7 @@ public class ProfilePanel extends JPanel {
                 updateLoginIndex.setAccessible(true);
                 updateLoginIndex.invoke(null, index, (byte) this.authHooks.getSetLoginIndexGarbageValue());
                 updateLoginIndex.setAccessible(false);
-            } else if (this.authHooks.getSetLoginIndexGarbageValue() <= Short.MAX_VALUE) {
+            } else if (this.authHooks.getSetLoginIndexGarbageValue() <= Short.MAX_VALUE && this.authHooks.getSetLoginIndexGarbageValue() >= Short.MIN_VALUE) {
                 Class<?> paramComposition = Class.forName(this.authHooks.getSetLoginIndexClassName(), true,
                         client.getClass().getClassLoader());
                 Method updateLoginIndex = paramComposition.getDeclaredMethod(this.authHooks.getSetLoginIndexMethodName(),
