@@ -1,15 +1,15 @@
 {
-  "setLoginIndexGarbageValue": 1,
-  "setLoginIndexMethodName": "ab",
-  "setLoginIndexClassName": "fe",
-  "jxSessionFieldName": "oy",
-  "jxSessionClassName": "ma",
-  "jxAccountIdFieldName": "og",
-  "jxAccountIdClassName": "fj",
-  "jxDisplayNameFieldName": "cy",
-  "jxDisplayNameClassName": "cy",
-  "jxAccountCheckFieldName": "fl",
+  "setLoginIndexGarbageValue": -1885498671,
+  "setLoginIndexMethodName": "ah",
+  "setLoginIndexClassName": "fh",
+  "jxSessionFieldName": "or",
+  "jxSessionClassName": "cx",
+  "jxAccountIdFieldName": "oz",
+  "jxAccountIdClassName": "de",
+  "jxDisplayNameFieldName": "cj",
+  "jxDisplayNameClassName": "bj",
+  "jxAccountCheckFieldName": "fo",
   "jxAccountCheckClassName": "client",
-  "jxLegacyValueFieldName": "ao",
-  "jxLegacyValueClassName": "wb"
+  "jxLegacyValueFieldName": "aa",
+  "jxLegacyValueClassName": "ws"
 }
